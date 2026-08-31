@@ -1,4 +1,7 @@
+
 # LinkedIn Content Scorer
+
+**Companion repo:** [positioning-messaging-gem](https://github.com/zSofisticated/positioning-messaging-gem) — score message match against the stress-tested positioning statement before scoring the post on its own merits.
 
 Score a draft LinkedIn post the way a senior B2B growth marketer would —
 hook strength, scroll-stop factor, CTA clarity, proof-point strength,
@@ -76,10 +79,7 @@ draft.
 Frankfurt, Germany, working across demand generation, partner marketing,
 programmatic advertising, and B2B channel strategy. Selected track record:
 
-- **Tesla Energy (EMEA)** — built a B2B partner channel program from zero
-  for the German market; the launch-day partner event coincided with a
-  1,500% spike in brand search volume and a 300% increase in lead-form
-  completion rate.
+- **Tesla Energy (EMEA)** 
 - **Mindshare / Lufthansa** — built a global programmatic advertising
   program across 35+ countries, generating 20% media savings in year one.
 - **Kodak Alaris (EMEA)** — delivered consistent year-over-year pipeline
@@ -100,21 +100,19 @@ here.
 ---
 
 ## Repo structure
-
-```
 linkedin-content-scorer/
 ├── prompts/
-│   └── linkedin_content_scorer.md   # copy/paste prompt, no install
+│ └── linkedin_content_scorer.md # copy/paste prompt, no install
 ├── cli/
-│   ├── score.py                     # Python CLI, calls Claude API
-│   └── requirements.txt
+│ ├── score.py # Python CLI, calls Claude API
+│ └── requirements.txt
 ├── web/
-│   └── index.html                   # single-file browser demo
+│ └── index.html # single-file browser demo
 ├── examples/
-│   └── before_after_example.md      # worked before/after example
+│ └── before_after_example.md # worked before/after example
 ├── LICENSE
 └── README.md
-```
+
 
 ## Roadmap
 
@@ -125,6 +123,4 @@ linkedin-content-scorer/
 Contributions and forks welcome — this is meant to be a working example,
 not a finished product.
 
-## License
-
-MIT — see [LICENSE](./LICENSE).
+---
