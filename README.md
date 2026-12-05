@@ -59,7 +59,9 @@ python score.py --file draft.txt
 
 ## Quick start (web)
 
-Open [`/web/index.html`](./web/index.html) directly in a browser — no
+**Live demo:** [zsofisticated.github.io/linkedin-content-scorer/web](https://zsofisticated.github.io/linkedin-content-scorer/web/)
+
+Or open [`/web/index.html`](./web/index.html) directly in a browser — no
 build step, no server. Paste your own Anthropic API key (kept in the
 browser tab only, never stored or transmitted anywhere but Anthropic's API)
 and your draft post.
