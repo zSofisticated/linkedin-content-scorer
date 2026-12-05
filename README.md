@@ -75,8 +75,8 @@ draft.
 
 ## About
 
-**Zsofi** is a freelance B2B marketing and growth consultant based in
-Frankfurt, Germany, working across demand generation, partner marketing,
+**Zsofia Raffa** is a GTM and AI growth expert with 15+ years of B2B
+marketing experience across EMEA, based in Frankfurt, Germany, working across demand generation, partner marketing,
 programmatic advertising, and B2B channel strategy. Selected track record:
 
 - **Tesla Energy (EMEA)** 
@@ -92,14 +92,16 @@ M.A. Economics (Corvinus University of Budapest), speaker at Martecopia
 2024 (London), and author of the **zSofisticated** LinkedIn newsletter on
 B2B marketing and sales.
 
-**Work with me:** if you'd like this kind of systematic, measurable
-approach applied to your B2B content, partner program, or demand-gen
-engine, [connect on LinkedIn](https://www.linkedin.com/) or open an issue
-here.
+**Say hello:** if you're applying this kind of systematic, measurable
+approach to B2B content, partner programs, or demand-gen,
+[connect on LinkedIn](https://www.linkedin.com/in/zsofia-raffa) or open an
+issue here.
 
 ---
 
 ## Repo structure
+
+```
 linkedin-content-scorer/
 ├── prompts/
 │ └── linkedin_content_scorer.md # copy/paste prompt, no install
@@ -112,6 +114,7 @@ linkedin-content-scorer/
 │ └── before_after_example.md # worked before/after example
 ├── LICENSE
 └── README.md
+```
 
 
 ## Roadmap
